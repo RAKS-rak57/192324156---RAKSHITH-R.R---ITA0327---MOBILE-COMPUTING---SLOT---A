@@ -1,0 +1,10 @@
+solution,condition,users,blocking_pct,access_delay_ms,ho_success_pct,throughput_kbps
+S1,Night,5000,0.0,60,97,5000
+S1,Weekday,20000,0.1,80,96,1200
+S1,Holiday,100000,8,500,90,300
+S2,Night,5000,0.0,55,99,5000
+S2,Weekday,20000,0.0,70,99,1200
+S2,Holiday,100000,2,300,96,300
+S3,Night,5000,0.0,50,96,5000
+S3,Weekday,20000,0.1,65,95,1500
+S3,Holiday,100000,5,600,89,400

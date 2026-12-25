@@ -1,0 +1,8 @@
+At 100,000 users        blocking %   throughput kbit/s
+  S1 installed             15.25          333
+  S1 after step E2          2.39          637
+  S2 installed              9.50          341
+  S2 after step E2          1.29          584
+  S3 installed             14.17          395
+  S3 after step E2          2.53          785
+Selected: S2 + E2 for holidays, local breakout, portal antennas

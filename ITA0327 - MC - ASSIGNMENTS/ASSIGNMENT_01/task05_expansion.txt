@@ -1,0 +1,12 @@
+S1 E0 installed                   carrier-sectors= 91 capacity= 3.33 Gbps block=15.25% thr= 333 kbps
+S1 E1 +6 sectors per terminal     carrier-sectors=103 capacity= 3.81 Gbps block= 9.59% thr= 381 kbps
+S1 E2 +1 carrier in terminals     carrier-sectors=167 capacity= 6.37 Gbps block= 2.39% thr= 637 kbps
+S1 E3 +1 carrier road/apron       carrier-sectors=206 capacity= 7.62 Gbps block= 0.00% thr= 762 kbps
+S2 E0 installed                   carrier-sectors= 96 capacity= 3.41 Gbps block= 9.50% thr= 341 kbps
+S2 E1 +6 sectors per terminal     carrier-sectors=120 capacity= 4.32 Gbps block= 2.82% thr= 432 kbps
+S2 E2 +1 carrier in terminals     carrier-sectors=160 capacity= 5.84 Gbps block= 1.29% thr= 584 kbps
+S2 E3 +1 carrier road/apron       carrier-sectors=192 capacity= 6.86 Gbps block= 0.00% thr= 686 kbps
+S3 E0 installed                   carrier-sectors= 93 capacity= 3.95 Gbps block=14.17% thr= 395 kbps
+S3 E1 +6 sectors per terminal     carrier-sectors=105 capacity= 4.55 Gbps block= 8.99% thr= 455 kbps
+S3 E2 +1 carrier in terminals     carrier-sectors=171 capacity= 7.85 Gbps block= 2.53% thr= 785 kbps
+S3 E3 +1 carrier road/apron       carrier-sectors=210 capacity= 9.10 Gbps block= 0.00% thr= 910 kbps

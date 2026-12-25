@@ -1,0 +1,8 @@
+  measurement/filtering       200 ms
+  A3 time-to-trigger          320 ms
+  preparation (S1 via MME)    150 ms
+  execution                    60 ms
+Total needed T=730 ms; minimum overlap = v*T = 24.3 m
+FAIL: tunnel exit, no portal antenna: overlap 15 m, dwell 0.45 s, margin -0.28 s -> radio link failure, RRC re-establishment
+SUCCESS: portal antenna overlap: overlap 120 m, dwell 3.60 s, margin +2.87 s -> handover completes
+Cell dwell: 2 km cell 60 s; 2.5 km tunnel 75 s

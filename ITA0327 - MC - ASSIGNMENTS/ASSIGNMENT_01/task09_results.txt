@@ -1,0 +1,15 @@
+S1   5000 blocking=0.0 access=64.0 ho=100.0 throughput=4873.1 utilisation=7.5
+S1  20000 blocking=0.0 access=80.9 ho=100.0 throughput=1662.4 utilisation=30.0
+S1  50000 blocking=0.6 access=211.3 ho=100.0 throughput=665.6 utilisation=75.1
+S1 100000 blocking=15.2 access=840.3 ho=99.5 throughput=332.8 utilisation=100.0
+S2   5000 blocking=0.0 access=63.9 ho=100.0 throughput=4895.5 utilisation=7.3
+S2  20000 blocking=0.0 access=80.4 ho=100.0 throughput=1704.0 utilisation=29.3
+S2  50000 blocking=0.0 access=200.5 ho=100.0 throughput=681.6 utilisation=73.4
+S2 100000 blocking=9.5 access=840.3 ho=99.5 throughput=340.8 utilisation=100.0
+S3   5000 blocking=0.0 access=65.0 ho=99.9 throughput=4979.3 utilisation=6.3
+S3  20000 blocking=0.0 access=86.6 ho=99.9 throughput=1972.1 utilisation=25.3
+S3  50000 blocking=0.5 access=260.0 ho=99.6 throughput=789.6 utilisation=63.3
+S3 100000 blocking=14.2 access=1800.0 ho=98.8 throughput=394.8 utilisation=100.0
+S1 sharp degradation (blocking>2% or hottest zone >100% load) from about 61000 users
+S2 sharp degradation (blocking>2% or hottest zone >100% load) from about 66000 users
+S3 sharp degradation (blocking>2% or hottest zone >100% load) from about 62000 users

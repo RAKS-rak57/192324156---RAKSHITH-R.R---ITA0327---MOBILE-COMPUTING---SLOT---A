@@ -1,0 +1,18 @@
+S1: Distributed macro + in-building DAS
+    radio sectors=91  carrier-sectors=91
+    Intl terminal      sectors= 28 carriers/sector=1  Mbps/carrier=40
+    Dom terminal       sectors= 24 carriers/sector=1  Mbps/carrier=40
+    Apron/cargo/fire   sectors= 15 carriers/sector=1  Mbps/carrier=32
+    Expressway         sectors= 24 carriers/sector=1  Mbps/carrier=32
+S2: Centralised RAN (C-RAN)
+    radio sectors=60  carrier-sectors=96
+    Intl terminal      sectors= 15 carriers/sector=2  Mbps/carrier=38
+    Dom terminal       sectors= 13 carriers/sector=2  Mbps/carrier=38
+    Apron/cargo/fire   sectors=  8 carriers/sector=2  Mbps/carrier=32
+    Expressway         sectors= 24 carriers/sector=1  Mbps/carrier=32
+S3: Neutral-host small cells + local core
+    radio sectors=93  carrier-sectors=93
+    Intl terminal      sectors= 30 carriers/sector=1  Mbps/carrier=50
+    Dom terminal       sectors= 24 carriers/sector=1  Mbps/carrier=50
+    Apron/cargo/fire   sectors= 15 carriers/sector=1  Mbps/carrier=32
+    Expressway         sectors= 24 carriers/sector=1  Mbps/carrier=32

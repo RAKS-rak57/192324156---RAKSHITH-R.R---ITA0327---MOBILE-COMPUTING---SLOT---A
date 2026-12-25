@@ -1,0 +1,9 @@
+S1 Night    N=  5000 block=  0.00% delay=    64 ms HOfail= 0.01% thr= 4873 kbps
+S1 Weekday  N= 20000 block=  0.00% delay=    81 ms HOfail= 0.01% thr= 1662 kbps
+S1 Holiday  N=100000 block= 15.25% delay=   840 ms HOfail= 0.52% thr=  333 kbps
+S2 Night    N=  5000 block=  0.00% delay=    64 ms HOfail= 0.00% thr= 4896 kbps
+S2 Weekday  N= 20000 block=  0.00% delay=    80 ms HOfail= 0.00% thr= 1704 kbps
+S2 Holiday  N=100000 block=  9.50% delay=   840 ms HOfail= 0.50% thr=  341 kbps
+S3 Night    N=  5000 block=  0.00% delay=    65 ms HOfail= 0.10% thr= 4979 kbps
+S3 Weekday  N= 20000 block=  0.00% delay=    87 ms HOfail= 0.14% thr= 1972 kbps
+S3 Holiday  N=100000 block= 14.17% delay=  1800 ms HOfail= 1.25% thr=  395 kbps

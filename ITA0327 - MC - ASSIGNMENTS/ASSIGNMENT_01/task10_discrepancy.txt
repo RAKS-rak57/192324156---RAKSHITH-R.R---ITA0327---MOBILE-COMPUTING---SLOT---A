@@ -1,0 +1,18 @@
+metric: predicted -> simulated
+S1 Night    block  0.0-> 0.00  delay   60->   64  HO  97->100.0  thr  5000-> 4873
+S1 Weekday  block  0.1-> 0.00  delay   80->   81  HO  96->100.0  thr  1200-> 1662
+S1 Holiday  block  8.0->15.25  delay  500->  840  HO  90-> 99.5  thr   300->  333
+S2 Night    block  0.0-> 0.00  delay   55->   64  HO  99->100.0  thr  5000-> 4896
+S2 Weekday  block  0.0-> 0.00  delay   70->   80  HO  99->100.0  thr  1200-> 1704
+S2 Holiday  block  2.0-> 9.50  delay  300->  840  HO  96-> 99.5  thr   300->  341
+S3 Night    block  0.0-> 0.00  delay   50->   65  HO  96-> 99.9  thr  5000-> 4979
+S3 Weekday  block  0.1-> 0.00  delay   65->   87  HO  95-> 99.9  thr  1500-> 1972
+S3 Holiday  block  5.0->14.17  delay  600-> 1800  HO  89-> 98.8  thr   400->  395
+Sensitivity: other random seeds at 100k (blocking %)
+  seed 1: S1=15.20  S2=9.15  S3=14.18
+  seed 2: S1=15.37  S2=8.33  S3=14.32
+  seed 3: S1=14.59  S2=8.50  S3=13.54
+Sensitivity: handover success if portal/boundary overlap is only 15-40 m
+  S1: 70.6%
+  S2: 89.9%
+  S3: 56.4%

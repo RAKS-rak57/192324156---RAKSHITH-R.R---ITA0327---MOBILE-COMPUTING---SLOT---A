@@ -1,0 +1,43 @@
+Offered load
+    5000 users: voice   125.0 E, emergency  0.33 E, data 0.25 Gbps
+   20000 users: voice   500.0 E, emergency  1.33 E, data 1.00 Gbps
+   50000 users: voice  1250.0 E, emergency  3.33 E, data 2.50 Gbps
+  100000 users: voice  2500.0 E, emergency  6.67 E, data 5.00 Gbps
+Capacity at 2% GoS: 30 ch -> 21.9 E; 62 ch -> 51.5 E
+Channels per sector needed for offered load in installed design
+  S1 N=  5000 intl-terminal A=  1.6 E -> channels 5
+  S1 N= 20000 intl-terminal A=  6.2 E -> channels 12
+  S1 N= 50000 intl-terminal A= 15.6 E -> channels 23
+  S1 N=100000 intl-terminal A= 31.2 E -> channels 41
+  S2 N=  5000 intl-terminal A=  2.9 E -> channels 7
+  S2 N= 20000 intl-terminal A= 11.7 E -> channels 19
+  S2 N= 50000 intl-terminal A= 29.2 E -> channels 39
+  S2 N=100000 intl-terminal A= 58.3 E -> channels 70
+  S3 N=  5000 intl-terminal A=  1.5 E -> channels 5
+  S3 N= 20000 intl-terminal A=  5.8 E -> channels 11
+  S3 N= 50000 intl-terminal A= 14.6 E -> channels 22
+  S3 N=100000 intl-terminal A= 29.2 E -> channels 39
+Sectors (carrier-sectors) needed = max(data, voice)
+  S1 N=  5000: 32
+  S1 N= 20000: 51
+  S1 N= 50000: 91
+  S1 N=100000: 172
+  S2 N=  5000: 32
+  S2 N= 20000: 52
+  S2 N= 50000: 93
+  S2 N=100000: 178
+  S3 N=  5000: 31
+  S3 N= 20000: 47
+  S3 N= 50000: 80
+  S3 N=100000: 152
+Reuse: D=R*sqrt(3N); SIR=(sqrt(3N))^n / i0, n=3.5
+  N=1 R=1.2 km D=2.08 km i0=6: SIR=0.6 dB
+  N=1 R=1.2 km D=2.08 km i0=2: SIR=5.3 dB
+  N=3 R=1.2 km D=3.60 km i0=6: SIR=8.9 dB
+  N=3 R=1.2 km D=3.60 km i0=2: SIR=13.7 dB
+Tunnel UL: PL(400 m,n=2.2)=94.8 dB, Prx=-88.8 dBm, sensitivity -118 -> margin 29.2 dB
+Gate DL (DAS/small cell/RRH 40 m): PL=95.7 dB, RSRP=-88.7 dBm, margin 21.3 dB over -110
+Gate UL: Prx=-78.7 dBm, margin 39.3 dB over -118
+Gate from outdoor macro at 1 km: PL=136.2+30 dB, RSRP=-142.0 dBm -> FAILS
+Control: PRACH 200x54=10800 preambles/s; registrations at 100k = 75.6/s
+Handover reserve: 2 of 32 channels per carrier-sector

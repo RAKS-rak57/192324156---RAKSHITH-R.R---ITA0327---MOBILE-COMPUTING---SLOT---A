@@ -1,0 +1,12 @@
+Arriving wide-body: 400 roamers, 300 kbps burst each, switch-on spread over 20 s
+Burst data demand = 120 Mbps; attach rate = 20/s
+RACH: 200 occasions/s x 54 preambles, load per occasion=0.10, collision prob=0.19% -> not limiting
+Gate area: S1 = 1 DAS sector (40 Mbps) -> load 300%
+S2 international fronthaul: 8 x 10G wavelengths x 4 = 32 carrier-sectors max; 30 in use
+S3 local core: capacity 60 registrations/s
+N=  5000 | S1: intlT air   8% core   3% | S2: intlT air   8% core   3% | S3: intlT air   6% core   7%
+N= 20000 | S1: intlT air  31% core  12% | S2: intlT air  31% core  12% | S3: intlT air  23% core  30%
+N= 50000 | S1: intlT air  78% core  30% | S2: intlT air  77% core  30% | S3: intlT air  58% core  74%
+N=100000 | S1: intlT air 156% core  50% | S2: intlT air 154% core  50% | S3: intlT air 117% core 126%
+1 arrival(s) at 100k: registrations 75.6/s -> S1/S2 50%, S3 126%
+3 arrival(s) at 100k: registrations 115.6/s -> S1/S2 77%, S3 193%

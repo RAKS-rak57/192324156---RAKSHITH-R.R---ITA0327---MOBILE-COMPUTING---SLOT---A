@@ -1,0 +1,9 @@
+  PRACH preamble (channel request)             +   5 ms  t=   5 ms
+  Random access response                       +   5 ms  t=  10 ms
+  RRC connection request/setup (assignment)    +  20 ms  t=  30 ms
+  NAS service request                          +  15 ms  t=  45 ms
+  Authentication + security (AKA)              +  60 ms  t= 105 ms
+  E-RAB / default bearer setup                 +  40 ms  t= 145 ms
+  IMS emergency registration + SIP INVITE      + 250 ms  t= 395 ms
+  Gateway to PSAP, ringing                     + 400 ms  t= 795 ms
+Emergency setup (estimated, unloaded): 0.80 s

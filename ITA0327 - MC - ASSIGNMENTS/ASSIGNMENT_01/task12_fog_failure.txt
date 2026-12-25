@@ -1,0 +1,4 @@
+Demand (terminal): 75000 call attempts/h, 2500 E, 150000 data sessions/h, 2.50 Gbps, 250 emergency calls/h, roamers 10000
+Re-registrations 38000; extra RTT = 2x300 km x 5 us/km + 7 ms routing = 10 ms
+Original S2+E2 : blocking 23.49% | data load  104% | re-attach  20.1 min | setup 2.11 s (+602 s mean wait in recovery) | emergency success recovery 40%, 6 h 74.5%
+Revised        : blocking  0.03% | data load   80% | re-attach   3.9 min | setup 1.22 s (+117 s mean wait in recovery) | emergency success recovery 99%, 6 h 99.9%

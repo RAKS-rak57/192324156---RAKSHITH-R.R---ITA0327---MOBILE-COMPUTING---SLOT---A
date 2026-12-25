@@ -1,0 +1,16 @@
+Platform: Python analytical + Monte Carlo model, seed=192324156, 20000 handover trials, loads=[5000, 20000, 50000, 100000]
+TC1 tunnel drive at 120 km/h (20000 crossings, v fixed)
+  S1: success 100.00%
+  S2: success 100.00%
+  S3: success 99.70%
+TC2 packed gate: 400 arrivals added to one sector already at design load (50k)
+  S1: sector data load  378%  voice blocking  6.12%
+  S2: sector data load  235%  voice blocking  0.02%
+  S3: sector data load  298%  voice blocking  4.72%
+TC3 one unit out of service in international terminal (50k and 100k)
+  S1 N= 50000: intlT blocking  0.96-> 0.97%  util  78-> 81%
+  S1 N=100000: intlT blocking 18.93->20.48%  util 156->162%
+  S2 N= 50000: intlT blocking  0.09-> 0.09%  util  77-> 82%
+  S2 N=100000: intlT blocking 11.46->13.30%  util 154->164%
+  S3 N= 50000: intlT blocking  0.49-> 0.49%  util  58-> 60%
+  S3 N=100000: intlT blocking 15.88->17.04%  util 117->121%
